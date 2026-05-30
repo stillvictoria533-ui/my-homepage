@@ -1,0 +1,12 @@
+# 密钥等敏感配置，绝不进仓库（项目第一原则）
+.env
+
+# 依赖与系统文件
+node_modules/
+.DS_Store
+.vercel
+.claude/
+
+# 本地存档与个人笔记，不发布到公开仓库（需要发布就删掉对应行）
+index.backup-*.html
+需求.txt

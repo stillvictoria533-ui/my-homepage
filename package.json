@@ -1,0 +1,9 @@
+{
+  "name": "xia-qidong-homepage",
+  "version": "1.0.0",
+  "private": true,
+  "description": "夏棋栋的个人主页，含接入 DeepSeek 的数字分身",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
